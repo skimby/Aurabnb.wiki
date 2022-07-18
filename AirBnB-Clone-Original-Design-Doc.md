@@ -1,5 +1,3 @@
-# AirBnB Clone Original Design Docs
-
 ### Minimum Viable Product
 The AirBnB Clone is an application clone of the AirBnB site. It was built using JavaScript, HMTL, Css, React, Redux, Node.js, Sequlize, Express.js, SQLite3, deployed with Heroku and cloud support from AWS.
 
